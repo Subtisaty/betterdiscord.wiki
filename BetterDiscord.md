@@ -1,4 +1,3 @@
-![](https://i.imgur.com/Q6IOlZ1.png)
 # BetterDiscord Repository 
 Welcome to my BetterDiscord repository and here you will find mostly themes for the most part, but I will venture into making plugins in the future.
 
